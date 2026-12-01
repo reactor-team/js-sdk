@@ -372,9 +372,7 @@ export interface Scene {
   prompt: string;
 }
 
-export const SCENES: ReadonlyArray<Scene> = [
-  /* ... */
-];
+export const SCENES: ReadonlyArray<Scene> = [/* ... */];
 ```
 
 `ScenePicker` reads `SCENES` → renders each as an image card. Click → image upload → `setImage` → wait → `setPrompt` → `start`.
