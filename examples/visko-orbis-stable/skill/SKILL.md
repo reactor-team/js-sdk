@@ -353,9 +353,7 @@ export interface Scene {
   imageUrl?: string; // present on image-backed scenes; absent = text-to-video
 }
 
-export const SCENES: ReadonlyArray<Scene> = [
-  /* ... */
-];
+export const SCENES: ReadonlyArray<Scene> = [/* ... */];
 export const TEXT_SCENES = SCENES.filter((s) => !s.imageUrl);
 export const IMAGE_SCENES = SCENES.filter(
   (s): s is Scene & { imageUrl: string } => !!s.imageUrl,

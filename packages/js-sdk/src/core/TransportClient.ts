@@ -23,10 +23,7 @@ import type { WebRTCTransportTimings } from "./WebRTCTransportClient";
 export type TransportTimings = WebRTCTransportTimings; // | MOQTransportTimings | ...
 
 export type TransportStatus =
-  | "disconnected"
-  | "connecting"
-  | "connected"
-  | "error";
+  "disconnected" | "connecting" | "connected" | "error";
 
 export type TransportEvent =
   | "statusChanged"

@@ -729,8 +729,7 @@ export function LingbotWorldController({ className }: { className?: string }) {
     // The published schema (0.2.5) doesn't declare `workers_ready` yet, so
     // widen the union locally; every other branch narrows to its typed shape.
     const msg = raw as
-      | LingbotWorld2Message
-      | { type: "workers_ready"; tsp_size?: number };
+      LingbotWorld2Message | { type: "workers_ready"; tsp_size?: number };
     if (!msg?.type) return;
     switch (msg.type) {
       case "workers_ready":
