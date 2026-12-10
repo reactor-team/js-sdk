@@ -30,6 +30,8 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
+      - name: Type check SDK (TypeScript 7)
+        run: pnpm --filter @reactor-team/js-sdk typecheck
       - run: pnpm build
       - run: pnpm --filter create-reactor-app build
 

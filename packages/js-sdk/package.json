@@ -42,6 +42,7 @@
     "prepack": "cp ../../LICENSE ../../NOTICE .",
     "postpack": "rm -f LICENSE NOTICE",
     "build": "tsup",
+    "typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
     "dev": "tsup --watch",
     "test": "vitest run",
     "test:watch": "vitest",
