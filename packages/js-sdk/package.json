@@ -42,6 +42,7 @@
     "prepack": "cp ../../LICENSE ../../NOTICE .",
     "postpack": "rm -f LICENSE NOTICE",
     "build": "tsup",
+    "typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
     "dev": "tsup --watch",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -67,13 +68,14 @@
     "zustand": "^5.0.6"
   },
   "devDependencies": {
+    "@typescript/native": "npm:typescript@^7.0.2",
     "@roamhq/wrtc": "^0.10.0",
-    "@types/node": "^25",
+    "@types/node": "^26.1.1",
     "@types/react": "^19.2.15",
     "@types/sdp-transform": "^2.15.0",
-    "prettier": "^3.8.4",
+    "prettier": "^3.9.6",
     "tsup": "^8.5.0",
-    "typescript": "^6.0.3",
-    "vitest": "^4.1.7"
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vitest": "^4.1.10"
   }
 }

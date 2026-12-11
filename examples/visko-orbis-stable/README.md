@@ -30,17 +30,17 @@ Plus the model's ancillary surface, deliberate and small: **resolution** (a pick
 
 ## Read it in this order
 
-| File                                                   | Why                                                                                                                                                                                                      |
+| File | Why |
 | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| `app/ViskoOrbisStableApp.tsx`                          | The whole mental model: one Provider (`jwtToken` resolver wired), a two-phase sidebar that self-organizes off the `state` snapshot, one video pane. Read it first.                                       |
-| `app/components/StatusBadge.tsx`                       | The connection lifecycle + the 429-capacity truth. "Is it working?" lives here.                                                                                                                          |
-| `app/components/PromptComposer.tsx`                    | T2V entry: presets + free-text → `setPrompt` → `start`.                                                                                                                                                  |
-| `app/components/ImageStarter.tsx`                      | I2V entry: the explicit upload→setImage→`start` chain — the awaited `setImage` IS the "decoded" gate on 3.0.0 (no broadcast to wait for).                                                                |
-| `app/components/EvolveScene.tsx`                       | The hero: morph the scene mid-run. Watch the button pending state while the awaited `set_prompt` is in flight.                                                                                           |
-| `app/lib/prompts.ts`                                   | The scene library — starter presets and per-scene evolutions. State-law: each evolution re-establishes the same setting/subject before shifting conditions, so the morph reads as cinematography.        |
+| `app/ViskoOrbisStableApp.tsx` | The whole mental model: one Provider (`jwtToken` resolver wired), a two-phase sidebar that self-organizes off the `state` snapshot, one video pane. Read it first. |
+| `app/components/StatusBadge.tsx` | The connection lifecycle + the 429-capacity truth. "Is it working?" lives here. |
+| `app/components/PromptComposer.tsx` | T2V entry: presets + free-text → `setPrompt` → `start`. |
+| `app/components/ImageStarter.tsx` | I2V entry: the explicit upload→setImage→`start` chain. Awaiting `setImage` on 3.0.0 confirms decoding. |
+| `app/components/EvolveScene.tsx` | The hero: morph the scene mid-run. Watch the button pending state while the awaited `set_prompt` is in flight. |
+| `app/lib/prompts.ts` | The scene library includes starter presets and per-scene evolutions. State-law: each evolution re-establishes the same setting/subject before shifting conditions, so the morph reads as cinematography. |
 | `app/components/SessionOptions.tsx` + `AudioPanel.tsx` | The small training-wheels surface: resolution picker (state-first with a documented fallback while PROD's offered list is empty), seed, audio toggle. All apply at the next `start` and survive `reset`. |
-| `app/components/Video.tsx`                             | The view — `ViskoOrbisStableMainVideoView audioTrack="main_audio"` so audio rides the same element as video.                                                                                             |     |
-| `app/api/reactor/token/route.ts`                       | The scoped-JWT mint the SDK's `jwtToken` resolver calls. Server-side; the browser only ever holds a short-lived credential for this one model + its own sessions.                                        |
+| `app/components/Video.tsx` | The view uses `ViskoOrbisStableMainVideoView audioTrack="main_audio"` so audio plays through the same element as video. | |
+| `app/api/reactor/token/route.ts` | The scoped-JWT mint the SDK's `jwtToken` resolver calls. Server-side; the browser only ever holds a short-lived credential for this one model + its own sessions. |
 
 ## Build on this
 

@@ -895,7 +895,8 @@ export class WebRTCTransportClient implements TransportClient {
     // The chain guarantees the previous change settled back to "stable"; if
     // something left us mid-negotiation, bail rather than throw — the next
     // queued change retries from a clean state.
-    if (pc.signalingState !== "stable") return;
+    const { signalingState } = pc;
+    if (signalingState !== "stable") return;
 
     const localSdp = pc.localDescription?.sdp;
     const remoteSdp = pc.remoteDescription?.sdp;

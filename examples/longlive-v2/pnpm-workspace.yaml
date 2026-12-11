@@ -2,5 +2,8 @@
 # the app's own dependencies even when the folder lives inside another workspace.
 packages: []
 
+overrides:
+  "next>sharp": 0.35.5
+
 allowBuilds:
   sharp: true

@@ -391,9 +391,7 @@ export interface Scene {
   imageUrl?: string; // present on image-backed scenes
 }
 
-export const SCENES: ReadonlyArray<Scene> = [
-  /* ... */
-];
+export const SCENES: ReadonlyArray<Scene> = [/* ... */];
 
 export const TEXT_SCENES = SCENES.filter((s) => !s.imageUrl);
 export const IMAGE_SCENES = SCENES.filter(
