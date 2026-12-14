@@ -384,8 +384,8 @@ async function main(): Promise<void> {
   console.log(chalk.white(`  # Add your API keys to .env.local`));
   console.log(chalk.white(`  pnpm dev\n`));
   console.log(chalk.cyan("Learn more:"));
-  console.log(chalk.white(`  Docs:    https://docs.reactor.inc/overview`));
-  console.log(chalk.white(`  Discord: https://discord.gg/xSbBWECQRk\n`));
+  console.log(chalk.white(`  Docs: https://docs.reactor.inc/overview`));
+  console.log(chalk.white(`  Help: https://www.reactor.inc/account/support\n`));
 }
 
 main().catch((err) => {
