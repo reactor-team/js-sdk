@@ -11,7 +11,7 @@
     "@reactor-models/visko-orbis-dynamic": "^1.4.0",
     "@reactor-team/js-sdk": "^3.0.0",
     "@reactor-team/ui": "^1.4.1",
-    "next": "^15.5.0",
+    "next": "^15.5.29",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "zustand": "^5.0.6"
