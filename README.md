@@ -53,6 +53,7 @@ export default function App() {
 ## Documentation
 
 - [Getting Started](https://docs.reactor.inc)
+- [Using with AI agents](https://docs.reactor.inc/resources/mcp-server): Reactor MCP (`https://mcp.reactor.inc/mcp`) gives your coding agent your projects, deployments, logs and usage; Reactor Docs MCP (`https://docs.reactor.inc/mcp`) searches the docs.
 
 ## License
 
